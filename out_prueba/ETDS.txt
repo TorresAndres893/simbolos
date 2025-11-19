@@ -1,0 +1,6 @@
+DECLARACION -> TIPO LIST_IDS { insertar cada id en TS con TIPO }
+ASIGNACION -> id = EXPR { comprobar id declarado; emit(id = EXPR.addr); TS.asignar(id) }
+IF_STMT -> if ( EXPR_REL ) STMT ELSE_PART { etiquetas y saltos }
+WHILE_STMT -> while ( EXPR_REL ) STMT { etiquetas y saltos }
+PRINT_STMT -> print ( EXPR ) { emit(print EXPR.addr) }
+EXPR/TERM/FACTOR -> reglas estándar. Num -> temporal; Id -> nombre; Op -> temp = left op right

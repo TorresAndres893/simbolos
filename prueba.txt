@@ -1,0 +1,4 @@
+int x, y;
+    x = 2 + 3 * 4;
+    y = x - 5;
+    if ( y > 10 ) { print(x); } else { print(y); }
